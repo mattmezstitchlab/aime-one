@@ -1,0 +1,264 @@
+.cap-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+.cap-filters .one-actions {
+  justify-content: flex-start;
+}
+.cap-filters .one-query {
+  margin-left: auto;
+}
+.one-filter-line.cap-categories {
+  margin-bottom: 0;
+}
+.cap-choice {
+  max-width: 100%;
+  gap: 16px;
+}
+.cap-choice > span {
+  display: block;
+  max-width: 220px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.cap-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+  font-weight: 450;
+}
+.cap-state.installed,
+.cap-state.update {
+  font-weight: 550;
+  color: var(--ink);
+}
+.cap-state.update:before {
+  content: '';
+  display: block;
+  width: 6px;
+  height: 6px;
+  background: currentColor;
+  border-radius: 50%;
+  margin-right: 2px;
+}
+.one-res-info > .cap-card-foot {
+  display: flex;
+  align-items: center;
+  gap: 4px 10px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.cap-card-foot .cap-state {
+  color: var(--ink);
+}
+.cap-lead {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.dialog .cap-lead > .one-resource-preview {
+  max-width: 96px;
+  flex-shrink: 0;
+  height: 96px;
+  background: var(--soft);
+}
+.cap-lead p {
+  margin: 3px 0;
+}
+.cap-lead small {
+  color: var(--muted);
+}
+.cap-descriptor {
+  display: grid;
+  gap: 18px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.cap-descriptor .one-spec {
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.cap-descriptor .one-notice[open] summary,
+.cap-contract b {
+  margin-bottom: 8px;
+}
+.cap-descriptor details p {
+  margin: 8px 0;
+  font-size: 13px;
+}
+.one-actions.start.cap-start {
+  margin-top: 0;
+}
+.cap-permissions {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 8px;
+  background: var(--soft);
+}
+.cap-permissions p {
+  font-size: 13px;
+  margin-top: 4px;
+}
+.cap-permissions b,
+.cap-contract b,
+.cap-descriptor strong {
+  font-weight: 550;
+}
+.cap-contract > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+}
+.cap-contract code {
+  font:
+    12px 'IBM Plex Mono',
+    monospace;
+  overflow-wrap: anywhere;
+}
+.cap-contract small {
+  color: var(--muted);
+  font-size: 13px;
+}
+.cap-preview {
+  position: relative;
+  background: var(--soft);
+  border-radius: 8px;
+  overflow: auto;
+  max-height: 54dvh;
+  isolation: isolate;
+  overscroll-behavior: contain;
+}
+.cap-preview .visitor {
+  min-height: 260px;
+}
+.cap-preview .v-page,
+.cap-preview .v-section {
+  padding-block: 22px;
+}
+.cap-preview .v-page > h1 {
+  font-size: 26px;
+}
+.cap-preview .v-container {
+  width: 91%;
+}
+.cap-preview .v-dialog {
+  z-index: 3;
+}
+.cap-preview .v-hero .v-intro p {
+  color: white;
+}
+.cap-preview .v-hero {
+  padding-top: 85px;
+  min-height: 410px;
+}
+.cap-preview .v-page .program-tabs {
+  margin: 12px 0 18px;
+}
+.cap-preview .v-calendar button {
+  font-size: 11px;
+}
+.cap-preview .v-calendar > div {
+  padding: 5px;
+}
+.cap-preview .tool-screen {
+  position: relative;
+  inset: 0;
+  display: block;
+}
+.cap-preview .tool-header {
+  display: none;
+}
+.cap-preview .poster-grid {
+  padding: 12px;
+  gap: 14px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.cap-preview .poster-canvas {
+  min-width: 0;
+}
+.cap-preview .poster-canvas canvas {
+  max-height: 320px;
+}
+.cap-preview .poster-grid > .stack {
+  gap: 10px;
+  min-width: 0;
+}
+.cap-preview[data-demo='form'],
+.cap-preview[data-demo='admin'] {
+  padding: 16px;
+}
+.cap-test-list p {
+  padding-block: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.cap-preflight {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.cap-preflight .one-actions {
+  justify-content: flex-start;
+}
+@media (max-width: 690px) {
+  .cap-choice > span {
+    max-width: 122px;
+  }
+  .cap-filters .one-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .cap-filters .one-select {
+    padding: 0 9px;
+    gap: 6px;
+  }
+  .cap-contract > div {
+    grid-template-columns: 1fr auto;
+  }
+  .cap-contract code {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .dialog .cap-lead > .one-resource-preview {
+    max-width: 66px;
+    height: 66px;
+  }
+  .cap-descriptor .one-spec {
+    font-size: 13px;
+    grid-template-columns: 94px 1fr;
+    gap: 8px;
+  }
+  .cap-preview .v-hero {
+    min-height: 490px;
+  }
+  .cap-preview .poster-grid {
+    display: flex;
+  }
+  .cap-preview .v-calendar button {
+    padding: 2px;
+    font-size: 10px;
+  }
+  .cap-preview .poster-canvas canvas {
+    max-height: 230px;
+  }
+  .cap-preview .v-calendar > div {
+    padding: 2px;
+  }
+  .cap-state {
+    font-size: 11px;
+  }
+  .one-res-info > .cap-card-foot {
+    align-items: baseline;
+  }
+}
