@@ -38,6 +38,7 @@ export type TrialState = {
   base: Project
   selected: string
   comparing: boolean
+  unionPilot?: boolean
   focus: (id: string) => void
   add: (r: Item) => void
   compare: () => void
@@ -270,7 +271,7 @@ export function TrialBar({ ctx, open }: { ctx: StudioContext; open: (s: string) 
         {trialSelection(ctx).ready !== false && (
           <button className="primary publish" onClick={() => open('review')}>
             <Check size={16} />
-            Valider
+            {t.unionPilot ? 'Proposer à UNION' : 'Valider'}
           </button>
         )}
       </div>
@@ -667,7 +668,9 @@ export function TrialModal({
   return (
     <Modal title="Valider l’essai" kicker={t.base.draft.content.name} close={() => !busy && close()}>
       <p>
-        {t.base.model
+        {t.unionPilot
+          ? 'Seules la référence publique et la version de cet instrument seront renvoyées à UNION. Aucun contenu ou réglage de l’essai ne sera enregistré ou installé.'
+          : t.base.model
           ? 'L’installation créera une copie privée. Le démonstrateur restera intact.'
           : 'Le brouillon sélectionné sera remplacé par cet essai. Une version de sauvegarde sera conservée. La publication ne changera pas.'}
       </p>
@@ -705,8 +708,7 @@ export function TrialModal({
           </details>
           <label className="one-tick">
             <input type="checkbox" checked={approved} onChange={(e) => allow(e.target.checked)} />
-            J’autorise l’installation de cette combinaison et des modifications de l’essai sur ce projet
-            uniquement.
+            {t.unionPilot ? 'Je confirme l’envoi de la référence publique à UNION, sans installation.' : 'J’autorise l’installation de cette combinaison et des modifications de l’essai sur ce projet uniquement.'}
           </label>
         </>
       )}
@@ -721,7 +723,7 @@ export function TrialModal({
         </button>
         <button disabled={busy || !approved || !!issue} onClick={() => void save()} className="primary">
           <PackagePlus size={16} />
-          {busy ? 'Installation…' : 'Confirmer l’installation'}
+          {t.unionPilot ? (busy ? 'Retour…' : 'Envoyer la proposition') : (busy ? 'Installation…' : 'Confirmer l’installation')}
         </button>
       </div>
     </Modal>

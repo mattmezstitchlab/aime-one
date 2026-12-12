@@ -17,7 +17,7 @@ import {
   useAutonomous,
   linkTo,
 } from './studio'
-import { appendTrial, trialRecipe, restage } from '../lib/trial.js'
+import { appendTrial, trialRecipe, restage, checkedTrial } from '../lib/trial.js'
 import { configurePin, pinOf } from '../lib/instruments.js'
 import { createNativeStore } from '../lib/native.js'
 import { publicSite } from '../lib/model.js'
@@ -30,6 +30,9 @@ import './viewer/visitor.css'
 
 const query = new URLSearchParams(location.search)
 const publicId = query.get('publication')
+const requestedUnionTrial = query.get('unionTrial') || ''
+const unionTrial = ['agenda', 'calendar', 'timeline'].includes(requestedUnionTrial) ? requestedUnionTrial : ''
+const unionReturn = 'https://union-auth-preview.aime-union.pages.dev/plus'
 const simulateMusic =
   query.get('simulation') === 'playlist' ||
   (query.get('instrument') === 'playlist' && query.get('demo') === '1')
@@ -102,6 +105,8 @@ function Workspace() {
   const [simulationProject, setSimulationProject] = useState('')
   const returnTo = useRef<Panel>('home')
   const [failure, setFailure] = useState('')
+  const unionStarted = useRef(false)
+  const [unionIssue, setUnionIssue] = useState('')
   const [panel, setPanel] = useState<Panel>(
     simulateMusic
       ? 'simulation'
@@ -437,6 +442,18 @@ function Workspace() {
       setPanel('simulation')
     }
   }
+  useEffect(() => {
+    if (!unionTrial || !catalog || !current || busyInit || unionStarted.current) return
+    unionStarted.current = true
+    const tool = catalog.instruments.find((item) => item.id === unionTrial && item.ready !== false)
+    const model = catalog.examples.find((item) => item.art === 'vows') || catalog.examples[0]
+    if (!tool || !model) {
+      setUnionIssue('Instrument ou démonstrateur indisponible.')
+      return
+    }
+    void beginTrial(tool, model.id).catch((e) => setUnionIssue(notifyError(e)))
+  }, [catalog, current, busyInit])
+
   function exitTrial() {
     const s = suspended.current
     if (!s) return
@@ -454,6 +471,15 @@ function Workspace() {
     if (!trial || !suspended.current) return
     const { base } = trial
     const payload = { action: 'trial', approved: true, steps: trialRecipe(activeSite), site: activeSite }
+    if (unionTrial) {
+      if (!base.model || payload.steps.length !== 1 || payload.steps[0].kind !== 'instrument' ||
+        payload.steps[0].id !== unionTrial) throw Error('Cet essai UNION accepte uniquement l’instrument initial sur un démonstrateur.')
+      checkedTrial(base.draft, payload, catalog, manager)
+      const step = payload.steps[0]
+      // Return public instrument metadata only. Never return the Site, user context, settings or JWT.
+      window.location.assign(unionReturn + '#proposition-one=' + encodeURIComponent(step.id + '@' + step.version))
+      return
+    }
     const result = base.model
       ? await api('/api/projects', 'POST', { ...payload, baseId: base.id })
       : await api('/api/projects', 'PUT', { ...payload, id: base.id, revision: base.revision })
@@ -589,6 +615,7 @@ function Workspace() {
     trial: trial
       ? {
           ...trial,
+          unionPilot: Boolean(unionTrial),
           exit: exitTrial,
           commit: commitTrial,
           compare: () => setTrial((s) => (s ? { ...s, comparing: !s.comparing } : s)),
@@ -672,6 +699,11 @@ function Workspace() {
       : null
   return (
     <div className={'workshop ' + (studioLight ? 'light' : '')}>
+      {unionTrial && <div className="trial-banner">
+        Essai UNION · Démonstrateur ONE · Aucun accès aux données UNION · Retour d’une proposition uniquement
+        {unionIssue && <span role="alert"> · {unionIssue}</span>}
+        {' · '}<a href={unionReturn}>Retour à UNION</a>
+      </div>}
       {autonomous && homePanels.includes(panel) && (
         <div className="trial-banner">Démo autonome · Données locales · UNION non connecté</div>
       )}
