@@ -191,7 +191,7 @@ function Workspace() {
         : panel === 'health'
           ? '?admin'
           : ''
-    window.history.replaceState(null, '', linkTo(trial ? '' : path))
+    window.history.replaceState(null, '', linkTo(unionTrial ? '?unionTrial=' + encodeURIComponent(unionTrial) : trial ? '' : path))
     document.title = trial
       ? 'Essayer + · ' + trial.base.draft.content.name + ' — AIME ONE'
       : projectPanel
