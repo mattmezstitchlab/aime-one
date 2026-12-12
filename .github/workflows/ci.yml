@@ -1,0 +1,41 @@
+name: Vérifications AIME ONE
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npm run check:release
+      - run: npm run test:cloudflare
+      - run: npm run cloudflare:check
+      - name: Reproductibilité du ZIP
+        run: |
+          cp dist/kit/SHA256SUMS "$RUNNER_TEMP/first.sha256"
+          npm run build
+          cmp "$RUNNER_TEMP/first.sha256" dist/kit/SHA256SUMS
+      - run: npm audit --omit=dev --audit-level=high
+      - uses: actions/upload-artifact@v4
+        if: github.event_name != 'pull_request' && github.event.repository.private
+        with:
+          name: aime-one-source
+          path: |
+            dist/kit/aime-studio.zip
+            dist/kit/SHA256SUMS
+            dist/kit/recette.txt
+          retention-days: 7
