@@ -1,0 +1,98 @@
+{
+  "at": "2026-12-12T08:33:10.955+00:00",
+  "build": "arena-v16.1 / cec3eaf9",
+  "results": [
+    {
+      "id": "create",
+      "status": "ok",
+      "ms": 3,
+      "detail": "Cinq instanciations en mémoire, avec identité, brouillon et onze collections."
+    },
+    {
+      "id": "clone",
+      "status": "ok",
+      "ms": 1,
+      "detail": "Structure sans données. Modification du clone sans changement de la source."
+    },
+    {
+      "id": "independence",
+      "status": "ok",
+      "ms": 1,
+      "detail": "Starter vide. Aucune des cinq signatures territoriales dans les autres configurations."
+    },
+    {
+      "id": "persistence",
+      "status": "ok",
+      "ms": 1543,
+      "detail": "Écriture serveur, deux lectures dont une après rechargement réel de la page de contrôle, suppression vérifiée."
+    },
+    {
+      "id": "event-causality",
+      "status": "ok",
+      "ms": 13,
+      "detail": "Titre modifié retrouvé une fois par la recherche et une fois dans chacune des cinq vues DOM."
+    },
+    {
+      "id": "archive",
+      "status": "ok",
+      "ms": 1,
+      "detail": "Public : 4 → 2 événements, après archivage et mise en privé."
+    },
+    {
+      "id": "undo",
+      "status": "ok",
+      "ms": 2,
+      "detail": "editSite → undo → redo via le store natif, dans une branche temporaire."
+    },
+    {
+      "id": "navigation",
+      "status": "ok",
+      "ms": 67,
+      "detail": "Deux clics réels sur le menu du lecteur : Programme, puis Accueil."
+    },
+    {
+      "id": "map",
+      "status": "ok",
+      "ms": 34,
+      "detail": "Leaflet : 9 repères et 3 parcours. Quatre couches instanciées, disponibilité réseau non testée."
+    },
+    {
+      "id": "config-switch",
+      "status": "ok",
+      "ms": 2,
+      "detail": "Deux configurations activées. Identités et menus distincts, pile vidée."
+    },
+    {
+      "id": "publish",
+      "status": "ok",
+      "ms": 1,
+      "detail": "Projection de publication sur copie. Identité et événements figés après deux mutations du brouillon."
+    },
+    {
+      "id": "export",
+      "status": "ok",
+      "ms": 8,
+      "detail": "Config et bundle v1 générés, reparsés, validés et contrôlés sur trois sentinelles privées."
+    },
+    {
+      "id": "import",
+      "status": "ok",
+      "ms": 2,
+      "detail": "Import v1 en mémoire. Deux rejets avant mutation, modèles inchangés. Aucune écriture utilisateur."
+    },
+    {
+      "id": "html-reopen",
+      "status": "ok",
+      "ms": 887,
+      "detail": "Lecteur lancé en iframe isolée sans accès au stockage d’origine. Identité, titre, 9 lieux et 8 événements lus."
+    }
+  ],
+  "export_examine": {
+    "octets": 5982464,
+    "sha256": "bb595a63cd2e5bbf043074240aabdeec0629375b8a6763a2892267c2beee1017",
+    "requetes_http": 0,
+    "repères": 9
+  },
+  "environnement": "Recette isolée · Chromium 151.0.7922.34",
+  "production": "Non vérifiée"
+}

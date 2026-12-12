@@ -1,0 +1,134 @@
+{
+  "at": "2026-12-12T10:02:02.337Z",
+  "build": "AIME ONE 1.0 / cec3eaf9",
+  "results": [
+    {
+      "id": "create",
+      "status": "ok",
+      "ms": 2,
+      "detail": "Cinq instanciations en mémoire, avec identité, brouillon et onze collections."
+    },
+    {
+      "id": "clone",
+      "status": "ok",
+      "ms": 1,
+      "detail": "Structure sans données. Modification du clone sans changement de la source."
+    },
+    {
+      "id": "independence",
+      "status": "ok",
+      "ms": 0,
+      "detail": "Starter vide. Aucune des cinq signatures territoriales dans les autres configurations."
+    },
+    {
+      "id": "persistence",
+      "status": "ok",
+      "ms": 2422,
+      "detail": "Écriture serveur, deux lectures dont une après rechargement réel de la page de contrôle, suppression vérifiée."
+    },
+    {
+      "id": "event-causality",
+      "status": "ok",
+      "ms": 7,
+      "detail": "Titre modifié retrouvé une fois par la recherche et une fois dans chacune des cinq vues DOM."
+    },
+    {
+      "id": "archive",
+      "status": "ok",
+      "ms": 1,
+      "detail": "Public : 4 → 2 événements, après archivage et mise en privé."
+    },
+    {
+      "id": "undo",
+      "status": "ok",
+      "ms": 1,
+      "detail": "editSite → undo → redo via le store natif, dans une branche temporaire."
+    },
+    {
+      "id": "navigation",
+      "status": "ok",
+      "ms": 39,
+      "detail": "Deux clics réels sur le menu du lecteur : Programme, puis Accueil."
+    },
+    {
+      "id": "map",
+      "status": "ok",
+      "ms": 14,
+      "detail": "Leaflet : 9 repères et 3 parcours. Quatre couches instanciées, disponibilité réseau non testée."
+    },
+    {
+      "id": "config-switch",
+      "status": "ok",
+      "ms": 2,
+      "detail": "Deux configurations activées. Identités et menus distincts, pile vidée."
+    },
+    {
+      "id": "publish",
+      "status": "ok",
+      "ms": 1,
+      "detail": "Projection de publication sur copie. Identité et événements figés après deux mutations du brouillon."
+    },
+    {
+      "id": "export",
+      "status": "ok",
+      "ms": 3,
+      "detail": "Config et bundle v1 générés, reparsés, validés et contrôlés sur trois sentinelles privées."
+    },
+    {
+      "id": "import",
+      "status": "ok",
+      "ms": 1,
+      "detail": "Import v1 en mémoire. Deux rejets avant mutation, modèles inchangés. Aucune écriture utilisateur."
+    },
+    {
+      "id": "html-reopen",
+      "status": "ok",
+      "ms": 681,
+      "detail": "Lecteur lancé en iframe isolée sans accès au stockage d’origine. Identité, titre, 9 lieux et 8 événements lus."
+    },
+    {
+      "id": "neutral",
+      "status": "ok",
+      "ms": 8,
+      "detail": "Création vide et 7 univers natifs sans fiche, média ni itinéraire hérité."
+    },
+    {
+      "id": "manifest",
+      "status": "ok",
+      "ms": 2,
+      "detail": "Contrat natif accepté et 8 mutations interdites rejetées."
+    },
+    {
+      "id": "lifecycle",
+      "status": "ok",
+      "ms": 2,
+      "detail": "Registre temporaire : déclaration, installation explicite, projet, mise à jour, export et désinstallation sans mutation rétroactive."
+    },
+    {
+      "id": "coexist",
+      "status": "ok",
+      "ms": 5,
+      "detail": "Projets Mariage natif et Territoires isolés. Fusion des structures sans dupliquer les instruments."
+    },
+    {
+      "id": "tools",
+      "status": "ok",
+      "ms": 9,
+      "detail": "16 contrats installés deux fois sans doublon. Référence de test 0.9.0 actualisée vers le calendrier 1.0.0, événement conservé dans le rendu."
+    },
+    {
+      "id": "versions",
+      "status": "ok",
+      "ms": 2,
+      "detail": "Instantané indépendant restauré puis réimporté au format v1 avec configuration et versions épinglées."
+    }
+  ],
+  "export_examine": {
+    "octets": 6002177,
+    "sha256": "fad209fad7ca2edfff9ce8d5d34e78cb525aaedb13d29d64cb9e6cdd3c084654",
+    "requetes_http": 0,
+    "repères": 9
+  },
+  "environnement": "Recette isolée · Chromium 151.0.7922.34",
+  "production": "Non vérifiée"
+}

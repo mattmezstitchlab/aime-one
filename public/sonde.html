@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="utf-8" /><meta name="robots" content="noindex, nofollow" /><title>Relecture de recette</title>
+  <body>
+    <script>
+      'use strict'
+      ;(async () => {
+        if (window.parent === window) return
+        const id = new URLSearchParams(location.search).get('id')
+        if (!/^[a-f0-9-]{36}$/.test(id)) return
+        const reply = (result) =>
+          parent.postMessage({ type: 'aime-reload-probe', id, ...result }, location.origin)
+        try {
+          if(new URLSearchParams(location.search).get('autonome')==='1'){
+            const {call}=await import('/runtime/demo.js')
+            const [row]=await call('/api/health?probe='+id)
+            reply({nonce:row?.results?.nonce,mode:performance.getEntriesByType('navigation')[0]?.type})
+            return
+          }
+          const response = await fetch('/api/health?probe=' + id, {
+            cache: 'no-store',
+            credentials: 'same-origin',
+          })
+          if (!response.ok) throw new Error()
+          const [row] = await response.json()
+          reply({ nonce: row?.results?.nonce, mode: performance.getEntriesByType('navigation')[0]?.type })
+        } catch {
+          reply({ error: true })
+        }
+      })()
+    </script>
+  </body>
+</html>

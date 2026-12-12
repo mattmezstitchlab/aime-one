@@ -1,0 +1,45 @@
+{
+  "usage": "Contrat descriptif des tables du banc d'essai uniquement. Ne pas créer ces tables sur le serveur du Studio d'origine.",
+  "tables": {
+    "aime_fabriques": {
+      "id": "text primary key",
+      "name": "text not null",
+      "subtitle": "text not null",
+      "position": "integer not null",
+      "offer": "text",
+      "sha": "text not null",
+      "site": "jsonb"
+    },
+    "aime_recettes": {
+      "id": "uuid primary key",
+      "scope": "text not null",
+      "origin": "text not null, foreign key: aime_fabriques.id, on delete restrict",
+      "revision": "integer not null",
+      "edition": "integer not null",
+      "draft": "jsonb not null, enveloppe authentifiée liée à la session",
+      "published": "jsonb, enveloppe authentifiée liée à la version publiée",
+      "archived": "boolean not null",
+      "updated_at": "timestamptz not null"
+    },
+    "aime_controles": {
+      "id": "uuid primary key",
+      "scope": "text not null",
+      "kind": "text not null",
+      "at": "timestamptz not null",
+      "build": "text not null",
+      "results": "jsonb not null, enveloppe authentifiée liée à la session"
+    }
+  },
+  "initialisation": {
+    "table": "aime_fabriques",
+    "champs_communs": {"sha": "cec3eaf9c6907a84ecb5523b0749c47d54818703dda2717f010148714bac1b35", "site": null},
+    "lignes": [
+      {"id":"montnoir","name":"Le Mont Noir — 365","subtitle":"Territoire transfrontalier","offer":"territoires","position":1},
+      {"id":"halle","name":"La Halle des Arts","subtitle":"Lieu culturel · démo fictive","offer":"culture","position":2},
+      {"id":"horizon","name":"Horizon Vivant","subtitle":"Association · démo fictive","offer":"association","position":3},
+      {"id":"atelier","name":"Atelier Boréal","subtitle":"Atelier · démo fictive","offer":"pro","position":4},
+      {"id":"starter","name":"AIME Starter","subtitle":"Modèle vide","offer":null,"position":5}
+    ]
+  },
+  "sécurité": "Refuser les accès directs anonymes et authentifiés au stockage serveur. Vérifier réellement les politiques et les privilèges, voir TESTS.md : la sonde de lecture/écriture directe est restée possible malgré les politiques demandées sur la recette."
+}

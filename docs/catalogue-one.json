@@ -1,0 +1,1350 @@
+[
+  {
+    "id": "montnoir",
+    "rank": 10,
+    "kind": "template",
+    "name": "Le Mont Noir — 365",
+    "description": "Paysages, sorties et itinéraires transfrontaliers.",
+    "attrs": {
+      "clip": "motion",
+      "cover": "1470071459604-3b5ec3a7fe05",
+      "offer": "territoires",
+      "universe": "territoires"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "halle",
+    "rank": 11,
+    "kind": "template",
+    "name": "La Halle des Arts",
+    "description": "Scènes, spectacles et rendez-vous d’un lieu culturel.",
+    "attrs": {
+      "cover": "cover-stage",
+      "offer": "culture",
+      "universe": "culture"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "horizon",
+    "rank": 12,
+    "kind": "template",
+    "name": "Horizon Vivant",
+    "description": "Actions, lieux et besoins d’une association.",
+    "attrs": {
+      "cover": "cover-tides",
+      "offer": "association",
+      "universe": "association"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "atelier",
+    "rank": 13,
+    "kind": "template",
+    "name": "Atelier Boréal",
+    "description": "Savoir-faire, collections de produits et visites.",
+    "attrs": {
+      "cover": "cover-craft",
+      "offer": "pro",
+      "universe": "artisan"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "starter",
+    "rank": 14,
+    "kind": "template",
+    "name": "AIME Starter",
+    "description": "Une structure générique et onze collections vides.",
+    "attrs": {
+      "offer": null,
+      "universe": "personnalise"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "camille-louis",
+    "rank": 21,
+    "kind": "example",
+    "name": "Camille & Louis",
+    "description": "Composition de mariage avec les instruments natifs.",
+    "attrs": {
+      "art": "vows",
+      "note": "19 · 06 · 2027",
+      "cover": "cover-vows",
+      "action": "Voir le programme",
+      "events": [
+        {
+          "id": "ceremonie",
+          "img": "cover-vows",
+          "date": "2027-06-19",
+          "desc": "Rendez-vous dans la cour des tilleuls.",
+          "time": "15h30",
+          "title": "La cérémonie"
+        },
+        {
+          "id": "diner",
+          "date": "2027-06-19",
+          "desc": "Le repas sera suivi d’une soirée dansante.",
+          "time": "19h30",
+          "title": "Le dîner au jardin"
+        },
+        {
+          "id": "brunch",
+          "date": "2027-06-20",
+          "desc": "Un dernier moment ensemble avant de repartir.",
+          "time": "11h00",
+          "title": "Le brunch"
+        }
+      ],
+      "kicker": "Le 19 juin 2027",
+      "origin": "starter",
+      "tagline": "Nous nous marions !",
+      "universe": "mariage",
+      "destination": "programmation"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "demonstration-relief",
+    "rank": 22,
+    "kind": "example",
+    "name": "Le Mont Noir — 365",
+    "description": "Démonstration du modèle Territoires.",
+    "attrs": {
+      "art": "ridge",
+      "note": "365",
+      "cover": "1470071459604-3b5ec3a7fe05",
+      "origin": "montnoir",
+      "display": "Mont Noir",
+      "universe": "territoires"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "demonstration-scene",
+    "rank": 23,
+    "kind": "example",
+    "name": "La Halle des Arts",
+    "description": "Scène culturelle de démonstration.",
+    "attrs": {
+      "art": "stage",
+      "cover": "cover-stage",
+      "origin": "halle",
+      "display": "LA HALLE\nDES ARTS",
+      "universe": "culture"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "demonstration-atelier",
+    "rank": 24,
+    "kind": "example",
+    "name": "Atelier Boréal",
+    "description": "Présentation d’un atelier d’artisanat.",
+    "attrs": {
+      "art": "craft",
+      "cover": "cover-craft",
+      "origin": "atelier",
+      "universe": "artisan"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "forma-studio",
+    "rank": 25,
+    "kind": "example",
+    "name": "Forma Studio",
+    "description": "Expérimentations visuelles et direction artistique.",
+    "attrs": {
+      "art": "form",
+      "cover": "cover-form",
+      "media": [
+        {
+          "id": "formes",
+          "img": "cover-form",
+          "type": "Composition numérique",
+          "title": "Reflets",
+          "credit": "AIME ONE · visuel synthétique"
+        },
+        {
+          "id": "matiere",
+          "img": "cover-craft",
+          "type": "Composition numérique",
+          "title": "Terre",
+          "credit": "AIME ONE · visuel synthétique"
+        },
+        {
+          "id": "ravage",
+          "img": "cover-tides",
+          "type": "Composition numérique",
+          "title": "La vague",
+          "credit": "AIME ONE · visuel synthétique"
+        }
+      ],
+      "action": "Explorer les séries",
+      "kicker": "Portfolio · Direction artistique",
+      "origin": "starter",
+      "display": "forma.",
+      "heading": "Forma Studio",
+      "tagline": "Matières, formes et identités en mouvement.",
+      "universe": "portfolio"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "demonstration-horizon",
+    "rank": 26,
+    "kind": "example",
+    "name": "Horizon Vivant",
+    "description": "Présentation des activités de l’association.",
+    "attrs": {
+      "art": "tide",
+      "cover": "cover-tides",
+      "origin": "horizon",
+      "universe": "association"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "mariage",
+    "rank": 30,
+    "kind": "universe",
+    "name": "Mariage",
+    "description": "Base native pour une invitation et le programme de la journée. Distincte d’UNION.",
+    "attrs": {
+      "view": "timeline",
+      "pages": [
+        "accueil",
+        "programmation"
+      ],
+      "tools": [
+        "agenda",
+        "timeline",
+        "gallery",
+        "multilingual",
+        "accessibility"
+      ],
+      "center": true,
+      "sections": [
+        "programme-preview",
+        "gallery"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "territoires",
+    "rank": 31,
+    "kind": "universe",
+    "name": "Territoires",
+    "description": "Organiser lieux, événements, itinéraires et saisons.",
+    "attrs": {
+      "pages": [
+        "accueil",
+        "territoire",
+        "carte",
+        "sejours",
+        "programmation"
+      ],
+      "tools": [
+        "cartography",
+        "calendar",
+        "agenda",
+        "dial",
+        "discovery",
+        "search",
+        "mosaic",
+        "simulator",
+        "gallery"
+      ],
+      "sections": [
+        "intent",
+        "dial",
+        "territory-grid",
+        "discovery",
+        "programme-preview"
+      ],
+      "collections": [
+        "services",
+        "products"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "culture",
+    "rank": 32,
+    "kind": "universe",
+    "name": "Culture",
+    "description": "Présenter une saison, ses lieux et ses rendez-vous.",
+    "attrs": {
+      "pages": [
+        "accueil",
+        "programmation",
+        "territoire",
+        "carte"
+      ],
+      "tools": [
+        "cartography",
+        "agenda",
+        "calendar",
+        "timeline",
+        "mosaic",
+        "communication",
+        "search",
+        "discovery"
+      ],
+      "sections": [
+        "intent",
+        "territory-grid",
+        "discovery",
+        "programme-preview"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "artisan",
+    "rank": 33,
+    "kind": "universe",
+    "name": "Artisan",
+    "description": "Mettre en valeur un atelier et ses créations.",
+    "attrs": {
+      "pages": [
+        "accueil",
+        "collection:products",
+        "collection:services",
+        "carte"
+      ],
+      "tools": [
+        "gallery",
+        "search",
+        "cartography",
+        "mosaic"
+      ],
+      "sections": [
+        "intent",
+        "territory-grid",
+        "gallery"
+      ],
+      "collections": [
+        "products",
+        "services"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "portfolio",
+    "rank": 34,
+    "kind": "universe",
+    "name": "Portfolio",
+    "description": "Composer des séries visuelles à partir de vos médias.",
+    "attrs": {
+      "pages": [
+        "accueil",
+        "collection:media"
+      ],
+      "tools": [
+        "gallery",
+        "communication",
+        "accessibility"
+      ],
+      "sections": [
+        "gallery"
+      ],
+      "collections": [
+        "media",
+        "projects"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "association",
+    "rank": 35,
+    "kind": "universe",
+    "name": "Association",
+    "description": "Fédérer un réseau autour de ses actions et besoins.",
+    "attrs": {
+      "pages": [
+        "accueil",
+        "territoire",
+        "programmation",
+        "carte"
+      ],
+      "tools": [
+        "calendar",
+        "agenda",
+        "dial",
+        "cartography",
+        "mosaic",
+        "search"
+      ],
+      "sections": [
+        "dial",
+        "intent",
+        "territory-grid",
+        "programme-preview"
+      ],
+      "collections": [
+        "organizations",
+        "needs"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "personnalise",
+    "rank": 36,
+    "kind": "universe",
+    "name": "Personnalisé",
+    "description": "Créer sans imposer de métier ou de composition.",
+    "attrs": {
+      "pages": [
+        "accueil"
+      ],
+      "tools": [
+        "accessibility",
+        "multilingual"
+      ],
+      "sections": []
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "entreprise",
+    "rank": 40,
+    "kind": "future",
+    "name": "Entreprise",
+    "description": "Périmètre à définir.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "artiste",
+    "rank": 41,
+    "kind": "future",
+    "name": "Artiste",
+    "description": "Périmètre à définir.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "commerce",
+    "rank": 42,
+    "kind": "future",
+    "name": "Commerce",
+    "description": "Périmètre à définir.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "evenement",
+    "rank": 43,
+    "kind": "future",
+    "name": "Événement",
+    "description": "Périmètre à définir.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "tourisme",
+    "rank": 44,
+    "kind": "future",
+    "name": "Tourisme",
+    "description": "Périmètre à définir.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "hebergement",
+    "rank": 45,
+    "kind": "future",
+    "name": "Hébergement",
+    "description": "Périmètre à définir.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "education",
+    "rank": 46,
+    "kind": "future",
+    "name": "Éducation",
+    "description": "Périmètre à définir.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "personnel",
+    "rank": 47,
+    "kind": "future",
+    "name": "Personnel",
+    "description": "Périmètre à définir.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "playlist",
+    "rank": 49,
+    "kind": "instrument",
+    "name": "Playlist collaborative",
+    "description": "De la suggestion au conducteur musical : simulez les décisions de plusieurs acteurs dans le Studio.",
+    "attrs": {
+      "cover": "cover-playlist",
+      "tests": [
+        "playlist",
+        "coexist",
+        "tools"
+      ],
+      "schemas": [
+        "events",
+        "people",
+        "organizations"
+      ],
+      "requires": [
+        "collections",
+        "causality"
+      ],
+      "scenario": {
+        "music": [
+          {
+            "id": "PL-01",
+            "cover": 1,
+            "title": "Soleil levant",
+            "artist": "June Marlow",
+            "duration": 216
+          },
+          {
+            "id": "PL-02",
+            "cover": 2,
+            "title": "Sous les étoiles",
+            "artist": "Nora Bell",
+            "duration": 233
+          },
+          {
+            "id": "PL-03",
+            "cover": 3,
+            "title": "Disco Riviera",
+            "artist": "Studio Palma",
+            "duration": 201
+          },
+          {
+            "id": "PL-04",
+            "cover": 4,
+            "title": "Les coquelicots",
+            "artist": "Ada Bloom",
+            "duration": 175
+          },
+          {
+            "id": "PL-05",
+            "cover": 5,
+            "title": "Onde verte",
+            "artist": "Club Atlas",
+            "duration": 224
+          },
+          {
+            "id": "PL-06",
+            "cover": 6,
+            "title": "Bleu pastel",
+            "artist": "Mila & Tom",
+            "duration": 194
+          },
+          {
+            "id": "PL-07",
+            "cover": 7,
+            "title": "Terracotta",
+            "artist": "Sienna Rose",
+            "duration": 189
+          },
+          {
+            "id": "PL-08",
+            "cover": 8,
+            "title": "Valse de minuit",
+            "artist": "Paul Perrin",
+            "duration": 214
+          },
+          {
+            "id": "PL-09",
+            "cover": 9,
+            "title": "Afterglow",
+            "artist": "Neon Coast",
+            "duration": 204
+          },
+          {
+            "id": "PL-10",
+            "cover": 5,
+            "title": "Vents d’été",
+            "artist": "Émile Vert",
+            "duration": 201
+          },
+          {
+            "id": "PL-11",
+            "cover": 1,
+            "title": "Soleil du soir",
+            "artist": "Noa Bright",
+            "duration": 242
+          },
+          {
+            "id": "PL-12",
+            "cover": 2,
+            "title": "Lune de miel",
+            "artist": "Juliet Stone",
+            "duration": 220
+          }
+        ],
+        "roles": {
+          "dj": {
+            "name": "Professionnel",
+            "label": "DJ",
+            "permissions": [
+              "read",
+              "sort",
+              "prepare",
+              "play"
+            ]
+          },
+          "guest": {
+            "name": "Invité",
+            "label": "Invité",
+            "permissions": [
+              "read",
+              "suggest",
+              "withdraw"
+            ]
+          },
+          "owner": {
+            "name": "Propriétaire",
+            "label": "Mariés",
+            "permissions": [
+              "read",
+              "review",
+              "sort",
+              "program"
+            ]
+          },
+          "visitor": {
+            "name": "Visiteur",
+            "label": "Visiteur",
+            "permissions": [
+              "read"
+            ]
+          },
+          "organizer": {
+            "name": "Organisateur",
+            "label": "Organisateur",
+            "permissions": [
+              "read",
+              "review",
+              "sort",
+              "program"
+            ]
+          },
+          "collaborator": {
+            "name": "Collaborateur",
+            "label": "Collaborateur",
+            "permissions": [
+              "read",
+              "sort"
+            ]
+          }
+        },
+        "rules": {
+          "desk": true,
+          "free": true,
+          "open": true,
+          "limit": 3,
+          "prepare": true,
+          "validation": "owner"
+        },
+        "actors": [
+          {
+            "id": "guest-1",
+            "org": "guests",
+            "name": "Léa Martin",
+            "role": "guest"
+          },
+          {
+            "id": "owner",
+            "org": "hosts",
+            "name": "Camille & Louis",
+            "role": "owner"
+          },
+          {
+            "id": "dj",
+            "org": "sound",
+            "name": "Alex Morel",
+            "role": "dj"
+          },
+          {
+            "id": "guest-2",
+            "org": "guests",
+            "name": "Noah Petit",
+            "role": "guest"
+          },
+          {
+            "id": "guest-3",
+            "org": "guests",
+            "name": "Anna Costa",
+            "role": "guest"
+          },
+          {
+            "id": "org",
+            "org": "hosts",
+            "name": "Sarah Bernard",
+            "role": "organizer"
+          },
+          {
+            "id": "helper",
+            "org": "sound",
+            "name": "Jules Aubert",
+            "role": "collaborator"
+          },
+          {
+            "id": "visitor",
+            "org": "public",
+            "name": "Malo Leroy",
+            "role": "visitor"
+          }
+        ],
+        "moments": [
+          {
+            "id": "welcome",
+            "name": "Cocktail",
+            "time": "18:00"
+          },
+          {
+            "id": "dinner",
+            "name": "Dîner",
+            "time": "20:00"
+          },
+          {
+            "id": "party",
+            "name": "Soirée dansante",
+            "time": "22:30"
+          }
+        ],
+        "opening": [
+          {
+            "at": "2026-11-16T15:15:00Z",
+            "op": "propose",
+            "actor": "guest-2",
+            "track": "PL-08",
+            "moment": "dinner"
+          },
+          {
+            "at": "2026-11-16T15:18:00Z",
+            "op": "approve",
+            "actor": "owner",
+            "track": "PL-08"
+          },
+          {
+            "at": "2026-11-16T15:22:00Z",
+            "op": "propose",
+            "actor": "guest-1",
+            "track": "PL-03",
+            "moment": "party"
+          },
+          {
+            "at": "2026-11-16T15:25:00Z",
+            "op": "approve",
+            "actor": "owner",
+            "track": "PL-03"
+          },
+          {
+            "at": "2026-11-16T15:26:00Z",
+            "op": "propose",
+            "actor": "guest-3",
+            "track": "PL-05",
+            "moment": "welcome"
+          },
+          {
+            "at": "2026-11-16T15:27:00Z",
+            "op": "approve",
+            "actor": "owner",
+            "track": "PL-05"
+          },
+          {
+            "at": "2026-11-16T15:28:00Z",
+            "op": "prepare",
+            "actor": "dj",
+            "track": "PL-08"
+          },
+          {
+            "at": "2026-11-16T15:30:00Z",
+            "op": "propose",
+            "actor": "guest-2",
+            "track": "PL-04",
+            "moment": "dinner"
+          },
+          {
+            "at": "2026-11-16T15:33:00Z",
+            "op": "propose",
+            "actor": "guest-1",
+            "track": "PL-01",
+            "moment": "welcome"
+          }
+        ],
+        "project": "camille-louis",
+        "preference": "Soul et disco, puis pop pour la soirée.",
+        "ruleLabels": {
+          "desk": "Conducteur actif",
+          "free": "Ajout libre",
+          "open": "Suggestions ouvertes",
+          "limit": "Limite par invité",
+          "prepare": "Préparation obligatoire",
+          "validation": "Validation"
+        },
+        "permissions": {
+          "ai": "Configurer les règles",
+          "me": "Modifier les données fictives",
+          "play": "Signaler la diffusion",
+          "read": "Consulter la playlist",
+          "sort": "Organiser les titres",
+          "review": "Valider ou refuser",
+          "prepare": "Préparer le conducteur",
+          "program": "Modifier les moments",
+          "suggest": "Proposer un morceau",
+          "withdraw": "Retirer ses suggestions",
+          "simulation": "Historique de simulation"
+        },
+        "organizations": [
+          {
+            "id": "guests",
+            "name": "Cercle des invités"
+          },
+          {
+            "id": "hosts",
+            "name": "Équipe d’organisation"
+          },
+          {
+            "id": "sound",
+            "name": "Atelier Sonore"
+          },
+          {
+            "id": "public",
+            "name": "Public"
+          }
+        ]
+      },
+      "portfolio": {
+        "Concept": "Préparer ensemble la musique d’un événement. Pour la première expérience, une invitée propose, les mariés choisissent et le DJ prépare le déroulé.",
+        "Causalité": "Le graphe relie acteur, décision et vues actualisées. Les erreurs, refus de permission et conflits restent traçables sans modifier la playlist.",
+        "Architecture": "Un seul registre de morceaux par essai. Chaque proposition relie son identifiant à un acteur, une organisation, un moment et ses décisions horodatées. Les vues sont calculées, jamais synchronisées par copie.",
+        "Design System": "Grille de 4 px, rayons de 8 px, Outfit et pictogrammes monochromes. Les statuts ont un libellé, les pochettes sont des illustrations originales.",
+        "Problématique": "Comment traiter les envies de chacun, respecter les choix de l’organisateur et tenir le conducteur à jour sans multiplier les listes ?",
+        "Fonctionnalités": "Recherche locale, quota individuel, validation manuelle ou automatique, classement par moment, indications de régie, retrait et annulation.",
+        "Perspectives utilisateurs": "Invité, propriétaire, organisateur, professionnel, collaborateur et visiteur. Le choix d’une perspective ne confère aucun droit sur le projet.",
+        "Démonstration interactive": "Ouvrez la simulation dans les trois panneaux existants. Choisissez une piste dans le répertoire, validez-la et marquez-la comme préparée. Aucun service musical n’est utilisé."
+      }
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "calendar",
+    "rank": 50,
+    "kind": "instrument",
+    "name": "Calendrier",
+    "description": "Vue mensuelle de la programmation avec navigation par mois.",
+    "attrs": {
+      "view": "calendrier",
+      "tests": [
+        "event-causality",
+        "tools"
+      ],
+      "module": "programme",
+      "schemas": [
+        "events"
+      ],
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "agenda",
+    "rank": 51,
+    "kind": "instrument",
+    "name": "Agenda",
+    "description": "Regrouper les événements par période dans le programme.",
+    "attrs": {
+      "view": "agenda",
+      "block": "programme-preview",
+      "tests": [
+        "event-causality",
+        "tools"
+      ],
+      "module": "programme",
+      "schemas": [
+        "events"
+      ],
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "timeline",
+    "rank": 52,
+    "kind": "instrument",
+    "name": "Timeline",
+    "description": "Présenter les étapes dans une chronologie interactive.",
+    "attrs": {
+      "view": "timeline",
+      "tests": [
+        "event-causality",
+        "tools"
+      ],
+      "module": "programme",
+      "schemas": [
+        "events"
+      ],
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "dial",
+    "rank": 53,
+    "kind": "instrument",
+    "name": "Cadran",
+    "description": "Explorer quatre saisons liées aux événements.",
+    "attrs": {
+      "block": "dial",
+      "tests": [
+        "tools",
+        "archive"
+      ],
+      "module": "seasonDial",
+      "schemas": [
+        "events"
+      ],
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "cartography",
+    "rank": 54,
+    "kind": "instrument",
+    "name": "Cartographie",
+    "description": "Repères et tracés Leaflet avec quatre fonds en ligne.",
+    "attrs": {
+      "page": "carte",
+      "block": "map",
+      "tests": [
+        "map",
+        "tools"
+      ],
+      "module": "map",
+      "schemas": [
+        "places"
+      ],
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "search",
+    "rank": 55,
+    "kind": "instrument",
+    "name": "Recherche",
+    "description": "Interroger les collections visibles par intention.",
+    "attrs": {
+      "block": "intent",
+      "tests": [
+        "event-causality",
+        "archive"
+      ],
+      "module": "intentSearch",
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "mosaic",
+    "rank": 56,
+    "kind": "instrument",
+    "name": "Mosaïque",
+    "description": "Grille éditoriale de lieux avec accès aux fiches.",
+    "attrs": {
+      "block": "territory-grid",
+      "tests": [
+        "tools"
+      ],
+      "schemas": [
+        "places"
+      ],
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "gallery",
+    "rank": 57,
+    "kind": "instrument",
+    "name": "Galerie",
+    "description": "Galerie des images accessibles dans les collections.",
+    "attrs": {
+      "block": "gallery",
+      "tests": [
+        "tools",
+        "coexist"
+      ],
+      "schemas": [
+        "media"
+      ],
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "communication",
+    "rank": 58,
+    "kind": "instrument",
+    "name": "Communication",
+    "description": "Décliner une fiche dans six formats visuels depuis Outils.",
+    "attrs": {
+      "tests": [
+        "coexist",
+        "tools"
+      ],
+      "module": "commStudio",
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "documents",
+    "rank": 59,
+    "kind": "instrument",
+    "name": "Documents",
+    "description": "Rendre le répertoire des documents visible dans la navigation.",
+    "attrs": {
+      "page": "collection:documents",
+      "tests": [
+        "archive",
+        "tools"
+      ],
+      "schemas": [
+        "documents"
+      ],
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "collections",
+    "rank": 60,
+    "kind": "instrument",
+    "name": "Collections",
+    "description": "Les onze schémas partagés de l’éditeur et leurs relations.",
+    "attrs": {
+      "tests": [
+        "create",
+        "independence",
+        "archive"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "form",
+    "rank": 61,
+    "kind": "instrument",
+    "name": "Formulaires",
+    "description": "Connecteur de collecte non activé. Aucune donnée n’est transmise.",
+    "attrs": {
+      "ready": false,
+      "tests": []
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "simulator",
+    "rank": 62,
+    "kind": "instrument",
+    "name": "Simulateurs",
+    "description": "Estimer des retombées économiques à partir d’hypothèses.",
+    "attrs": {
+      "block": "simulator",
+      "tests": [
+        "tools"
+      ],
+      "module": "economicSimulator"
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "accessibility",
+    "rank": 63,
+    "kind": "instrument",
+    "name": "Accessibilité",
+    "description": "Configurer contraste, mouvement, espacement et lisibilité.",
+    "attrs": {
+      "tests": [
+        "navigation",
+        "tools"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "multilingual",
+    "rank": 64,
+    "kind": "instrument",
+    "name": "Multilingue",
+    "description": "Travailler et naviguer en français, anglais ou néerlandais.",
+    "attrs": {
+      "tests": [
+        "tools",
+        "html-reopen"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "admin",
+    "rank": 65,
+    "kind": "instrument",
+    "name": "Administration",
+    "description": "Gérer l’espace depuis les réglages. Aucun droit administrateur transférable.",
+    "attrs": {
+      "ready": false,
+      "tests": [
+        "persistence"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "causality",
+    "rank": 66,
+    "kind": "instrument",
+    "name": "Causalité",
+    "description": "Lier les représentations aux fiches sources sans copier les contenus.",
+    "attrs": {
+      "tests": [
+        "event-causality",
+        "archive",
+        "publish"
+      ],
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "discovery",
+    "rank": 67,
+    "kind": "instrument",
+    "name": "Découverte",
+    "description": "Générer un parcours selon la saison, le public et les envies.",
+    "attrs": {
+      "block": "discovery",
+      "tests": [
+        "tools",
+        "archive"
+      ],
+      "module": "discoveryEngine",
+      "schemas": [
+        "places",
+        "events"
+      ],
+      "requires": [
+        "collections"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "graphite",
+    "rank": 71,
+    "kind": "design",
+    "name": "Graphite",
+    "description": "Outfit, noir sur fond clair. Grille 4 px et angles de 8 px.",
+    "attrs": {
+      "tone": "light",
+      "tests": [
+        "tools",
+        "html-reopen"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "obsidienne",
+    "rank": 72,
+    "kind": "design",
+    "name": "Obsidienne",
+    "description": "Fond sombre et texte clair, sans changer la structure du projet.",
+    "attrs": {
+      "tone": "dark",
+      "tests": [
+        "tools",
+        "html-reopen"
+      ]
+    },
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "personal",
+    "rank": 81,
+    "kind": "plan",
+    "name": "ONE Personal",
+    "description": "Préparez les droits d’un usage individuel.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "professional",
+    "rank": 82,
+    "kind": "plan",
+    "name": "ONE Professional",
+    "description": "Préparez les droits d’une activité professionnelle.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "agency",
+    "rank": 83,
+    "kind": "plan",
+    "name": "ONE Agency",
+    "description": "Distinguez l’utilisation du logiciel et la redistribution aux clients.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  },
+  {
+    "id": "cloud",
+    "rank": 84,
+    "kind": "plan",
+    "name": "ONE Cloud",
+    "description": "Préparez les services distants séparément des créations exportées.",
+    "attrs": {},
+    "author": "AIME ONE",
+    "version": "1.0.0",
+    "license": "AIME-Demo"
+  }
+]

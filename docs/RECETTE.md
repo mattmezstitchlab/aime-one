@@ -1,0 +1,32 @@
+# AIME ONE — Première livraison indépendante
+
+## Périmètre
+
+L’accueil, les démonstrateurs, les packs, les modèles, le Market, les licences, les instruments, le Studio AI + ME, les exports et l’administration utilisent une seule application. La fiche conserve sa démonstration générique. « Essayer + » part d’une copie en mémoire du projet choisi ; l’installation explicite est distincte de l’essai. Aucun droit UNION n’est acquis.
+
+## Contrôles du 12 décembre 2026
+
+- Compilation : installation propre par `npm ci`, contrôles TypeScript et compilation Vite réussis. Une reconstruction à partir du ZIP dans un répertoire vierge a donné les mêmes empreintes pour les 69 fichiers de `dist`, archive comprise. Le principal fichier JavaScript dépasse le seuil d’avertissement Vite de 500 ko. Le premier envoi Vercel a échoué sur l’omission de `.gitignore` par l’hébergeur. L’empaquetage transmet désormais les cinq fichiers de configuration Git et CI autorisés. La compilation hébergée a ensuite réussi.
+- Dépendances : l’audit npm initial a signalé 14 entrées (8 modérées, 5 élevées, 1 critique). Retrait des paquets de routage et d’animation inutilisés, correction du verrouillage des dépendances directes et transitives, y compris les outils de compilation et de test. `npm audit --json` et `npm audit --omit=dev --json` ont renvoyé 0 vulnérabilité signalée après `npm ci`. Cela ne remplace pas un audit de sécurité complet. Deux avertissements de dépréciation restent visibles à l’installation : ESLint 9 et node-domexception.
+- Intégrité : empreinte du catalogue contrôlée. Contrôles des chemins et signatures de secrets, absence des valeurs de l’environnement de recette dans les fichiers livrés. Pas de `.env`, de configuration d’hôte contenant des clés ni d’instrumentation de l’ancien hébergeur dans `dist/index.html`. Le fichier `kit/SHA256SUMS` couvre l’archive.
+- Bibliothèque : vérification de 33 contrats et de 186 applications en mémoire (31 ressources installables × 6 démonstrateurs). Les aperçus Administration et Formulaires restent non installables. Ouverture sous Chromium des 33 fiches via Essayer +, examen du récapitulatif pour les 31 installables et abandon sans installation. L’installation de toutes les combinaisons dans un espace distant n’est pas revendiquée.
+- Démo statique, sous Chromium : 21 scénarios System Health vérifiés sans API distante. Test du calendrier, changement du début de semaine, personnalisation d’une fiche ME, comparaison avec l’original, combinaison avec Timeline, historique, rejet sans consentement et installation sur copie. Rechargement, essai abandonné sur projet privé, installation validée sur ce même brouillon, réglages de Playlist et commandes mobiles à 375 px. Les essais sans confirmation n’ont produit aucune mutation de l’API projet.
+- Cloudflare : le Worker a été exécuté localement par Miniflare/workerd. Mode sans secret : catalogue, page, contrat UNION en lecture seule et refus des écritures distantes. Mode serveur : les cinq routes et le vrai client Supabase utilisent un transport Storage de test éphémère, sans accès à une base de production. Cas exercés : session HttpOnly, installation d’univers, refus en l’absence de consentement, validation, accès sans cookie, publication, conflit de révision, rôle autoproclamé, sonde de santé et suppression. `wrangler deploy --dry-run` a préparé le Worker avec le binding ASSETS, sans publication Cloudflare.
+
+## Recette HTTPS sur Vercel
+
+Le 12 décembre 2026, la démonstration AIME ONE sur Vercel a servi la page d’accueil sans requête vers un hôte tiers pendant le contrôle Chromium. Téléchargement vérifié dans Réglages → Sources et tests : le contenu du ZIP et son SHA-256 correspondaient à l’archive locale. Le mode autonome explicite a également conservé un titre après rechargement avec toutes les requêtes `/api/` bloquées dans le navigateur.
+
+- À 12:38:27 UTC, **21 scénarios System Health sur 21 ont retourné `ok`** en recette hébergée. Résultats bruts : `docs/mesures-release.json` (la série porte le nom historique « Playlist »). Le statut de production reste **non vérifié**. Les mesures ne sont pas réinjectées comme résultats d’un autre espace.
+- `tests/independent.py` : isolation sans écriture pendant l’essai, édition, comparaison, installation confirmée sur copie et sur projet privé, persistance après rechargement, mobile et passage par la Playlist. `tests/playlist_ui.py --installation` : six perspectives, refus, conflit, retrait, historique, conducteur, consentement explicite et révision intacte en simulation. `tests/panels.py` : dimensions, repli et bascule AI / + / ME.
+- `tests/browser.py`, `tests/interactions.py`, `tests/instruments.py`, `tests/manager.py` : contrôles et historique, imports, export HTML hors réseau, changement de modèle, médias, cartes, quatre fonds en ligne, langues, rendu du programme, communication, retrait et restauration et cycle d’un manifeste. L’export contrôlé pesait 6 003 836 octets ; 9 repères et zéro requête HTTP lors de la relecture autonome.
+- `tests/permissions.mjs`, `tests/universes.mjs`, `tests/storage.mjs` : accès inter-espaces et rôles déclarés par le client refusés, invitation non réutilisable, retrait de publication, isolation des univers, écritures UNION refusées et accès anonyme direct au coffre refusé. Pas de test d’un logiciel UNION distant.
+- Préparation Git : branche locale `main` avec commit source, répertoire `aime-one` en mode 0700, aucune destination distante. Les deux workflows sont fournis, pas exécutés sur GitHub. La publication GitHub privée et la mise en ligne Cloudflare requièrent des accès à ces comptes, absents de la recette. L’hébergement vérifié est Vercel.
+
+## Rejouer la recette
+
+`npm ci`, `npm test`, `npm run build`, `npm run check:release`, `npm run test:cloudflare`, `npm run cloudflare:check`. Les tests interactifs s’exécutent sur un hébergement HTTPS de démonstration dans des contextes neufs. `docs/TESTS.md` et les captures de mesures JSON consignent les campagnes antérieures, pas une garantie de fonctionnement de production.
+
+## Limites de portée
+
+Aucune création de compte ni accès à un espace réel UNION. Pas d’activation commerciale, de transaction ni de diffusion musicale. Aucun client, label ou résultat commercial n’est revendiqué. Un test local du Worker ne constitue pas un déploiement sur un compte Cloudflare. Une archive Git prête à pousser n’est pas un dépôt GitHub distant.
